@@ -5,6 +5,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import StudEntry from './components/StudEntry'
 import SearchStudent from './components/SearchStudent'
+import ViewStd from './components/ViewStd'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,6 +14,7 @@ function App() {
     <>
       <StudEntry/>
       <SearchStudent/>
+      <ViewStd/>
     </>
   )
 }
