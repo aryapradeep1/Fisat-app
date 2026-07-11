@@ -6,6 +6,7 @@ import './App.css'
 import StudEntry from './components/StudEntry'
 import SearchStudent from './components/SearchStudent'
 import ViewStd from './components/ViewStd'
+import DeleteStd from './components/DeleteStd'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,6 +16,7 @@ function App() {
       <StudEntry/>
       <SearchStudent/>
       <ViewStd/>
+      <DeleteStd/>
     </>
   )
 }
